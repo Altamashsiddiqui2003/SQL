@@ -9,6 +9,8 @@ Phone varchar(15),
 AccountCreactionDate date
 );
 
+
+
 drop table coustomer;
 
 desc coustomer
