@@ -64,4 +64,14 @@ MODIFY FirstName VARCHAR(50) NOT NULL;
 
 ALTER TABLE Customers
 ADD CONSTRAINT uq_Email UNIQUE (Email);
+
+INSERT INTO Customers
+(CustomerID, FirstName, LastName, Email, Phone, DateOfBirth)
+VALUES
+(101,'Rahul','Sharma','rahul@gmail.com','9876543210','1998-04-15');
+
+INSERT INTO Accounts
+(AccountID, CustomerID, AccountType, Balance)
+VALUES
+(201,101,'Savings',25000);
 show tables;
